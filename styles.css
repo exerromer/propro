@@ -1,0 +1,96 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+header {
+    background-color: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Presentación */
+.presentacion {
+    background-color: white;
+    margin: 20px; 
+    padding: 20px;
+    border: 2px solid #ccc; 
+    border-radius: 10px;
+}
+
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.tarjeta {
+    width: 300px;
+    background-color: white;
+    margin: 15px; 
+    padding: 15px; 
+    border: 2px solid #ddd; 
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.tarjeta h3 {
+    color: #1e3a8a;
+}
+
+.precio {
+    font-size: 22px;
+    font-weight: bold;
+    color: green;
+}
+
+
+.boton {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-decoration: none; 
+}
+
+.boton:hover {
+    background-color: #1d4ed8;
+}
+
+footer {
+    text-align: center;
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+#titulo{
+    width: 300px;
+    background-color: rgb(110, 25, 25);
+    margin: 15px; 
+    padding: 15px; 
+    border: 2px solid #9b1616; 
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 8px rgba(140, 74, 228, 0.2)
+}
+#titulo img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+#titulo h3 {
+    color: #1e3a8a;
+}
